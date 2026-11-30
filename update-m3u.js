@@ -81,7 +81,7 @@ for (const script of scripts) {
       const tvgLogoUrl = 'https://raw.githubusercontent.com/malimujo/HRT-Poslovni-tjedan/main/poslovnitjedan.png';
 
       const m3uContent = `#EXTM3U
-#EXTINF:-1 tvg-logo="${tvgLogoUrl}" group-title="Slušaonica",${emisijaInfo}
+#EXTINF:-1 tvg-logo="${tvgLogoUrl}" group-title="SLUŠAONICA",${emisijaInfo}
 ${result.mp3}`;
 
       fs.writeFileSync('Poslovni_tjedan.m3u', m3uContent);
